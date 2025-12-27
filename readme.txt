@@ -1,6 +1,7 @@
-=======================
+
 Kontonummer Validierung
 =======================
+
 Das angefügte Programm führt eine Kontonummerprüfung durch.
 Die Kontonummer wird anfangs über ein Input Feld eingegeben, welche dann auf Korrektheit und gelistete Kriterien geprüft wird.
 
